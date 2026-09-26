@@ -60,7 +60,7 @@ Real-time 2D water simulation built for a Unity game
 <img src="Unity_36UyNlaFgO.gif" alt="Unity water simulation">
 
 vapt, a terminal typing test with online leaderboards
-<a href="https://github.com/Gabril0/vapt"><img src="https://github.com/user-attachments/assets/c4304935-90f7-4a34-b2f6-d3a08feff6cb" alt="vapt terminal typing test"></a>
+<a href="https://github.com/Gabril0/vapt"><img src="https://github.com/user-attachments/assets/c35493cb-0cae-4c3b-8bd9-71db2b7d1b0e" alt="vapt terminal typing test"></a>
 
 Code Fighter, a gamified programming-contest scoreboard
 <a href="https://github.com/Gabril0/code-fighter"><img src="https://github.com/user-attachments/assets/3b7f418a-c500-4788-9133-e99921db1237" alt="Code Fighter boxing ring"></a>
