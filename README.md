@@ -5,8 +5,7 @@ Universidade Federal de Uberlândia
 <a href="https://www.ufu.br"><img src="Ufu_logo.png" alt="UFU logo" width="18" height="18"/></a>.
 
 Back-end developer and computer vision researcher with hands-on experience in
-production environments and academic research. I currently build financial
-systems at Kanastra, one of Brazil's leading fintechs, and I have a background
+production environments and academic research. I have a background
 that spans distributed backends, machine learning research, and game development.
 
 I write about my studies and side projects on my blog:
@@ -15,10 +14,7 @@ I write about my studies and side projects on my blog:
 
 #### What I do  (￣^￣)ゞ
 
-- Junior Software Engineer at Kanastra, building a controllership system for
-  wallet calculations, handling financial data processing and reporting.
-- Previously Back End Developer at Kanastra: registry and expenses systems with
-  automated validation and reconciliation, and microservice architecture.
+- Worked as a Software Engineer at a financial company, building a registry system (due diligence automation), expense systems with automated validation and reconciliation, and a microservice architecture. Also helped build a controllership system for managing financial wallets.
 - Computer vision research: Attention U-Net for medical image segmentation.
 - Shipped several games as engineer and designer with Broken Tooth Studios and
   Adasys (UFU's game club): movement and physics systems, shaders, VFX, and audio.
