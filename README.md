@@ -19,18 +19,6 @@ I write about my studies and side projects on my blog:
 - Shipped several games as engineer and designer with Broken Tooth Studios and
   Adasys (UFU's game club): movement and physics systems, shaders, VFX, and audio.
 
-#### Tech I work with  (oﾟvﾟ)ノ
-
-<p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
-</p>
-
 #### Background  ᕕ( ᐛ )ᕗ
 
 - B.Sc. in Information Systems, Universidade Federal de Uberlândia (2021–2026).
